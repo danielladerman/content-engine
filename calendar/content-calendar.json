@@ -1,0 +1,192 @@
+[
+  {
+    "id": "W1-01",
+    "title": "The #1 reason SMBs waste money on AI",
+    "week": 1,
+    "type": "Contrarian Take",
+    "platform": "linkedin",
+    "status": "draft",
+    "target_date": "2026-02-18",
+    "publish_date": null,
+    "hook": "Most small businesses waste money on AI for the same reason.",
+    "cta": "What's the biggest bottleneck in your business right now?",
+    "draft_file": "drafts/week-01/01-smbs-waste-money-on-ai.md",
+    "instagram_format": "carousel",
+    "metrics": {
+      "impressions": null,
+      "engagement": null,
+      "leads": null
+    }
+  },
+  {
+    "id": "W1-02",
+    "title": "3 signs your business is ready for AI automation",
+    "week": 1,
+    "type": "Educational",
+    "platform": "linkedin",
+    "status": "draft",
+    "target_date": "2026-02-19",
+    "publish_date": null,
+    "hook": "AI isn't for every business. Here's how to know if yours is ready.",
+    "cta": "Score yourself 0-3. If you're at 2+, AI isn't optional anymore.",
+    "draft_file": "drafts/week-01/02-three-signs-ready-for-ai.md",
+    "instagram_format": "carousel",
+    "metrics": {
+      "impressions": null,
+      "engagement": null,
+      "leads": null
+    }
+  },
+  {
+    "id": "W1-03",
+    "title": "What a $500K company can do with AI that a $50M company can't",
+    "week": 1,
+    "type": "Insight",
+    "platform": "linkedin",
+    "status": "draft",
+    "target_date": "2026-02-20",
+    "publish_date": null,
+    "hook": "Smaller companies have a massive AI advantage that most people miss.",
+    "cta": "What would you automate first if you could implement it in 2 weeks?",
+    "draft_file": "drafts/week-01/03-500k-vs-50m-advantage.md",
+    "instagram_format": "reel",
+    "metrics": {
+      "impressions": null,
+      "engagement": null,
+      "leads": null
+    }
+  },
+  {
+    "id": "W1-04",
+    "title": "87% of SMBs report AI productivity gains — but here's what that hides",
+    "week": 1,
+    "type": "Stat + Take",
+    "platform": "linkedin",
+    "status": "draft",
+    "target_date": "2026-02-21",
+    "publish_date": null,
+    "hook": "87% of SMBs report increased productivity with AI. But here's what that number hides.",
+    "cta": "Are you measuring AI productivity, or AI profitability?",
+    "draft_file": "drafts/week-01/04-industry-stat-take.md",
+    "instagram_format": "single_image",
+    "metrics": {
+      "impressions": null,
+      "engagement": null,
+      "leads": null
+    }
+  },
+  {
+    "id": "W2-01",
+    "title": "The AI audit framework I use to find hidden savings",
+    "week": 2,
+    "type": "Process Reveal",
+    "platform": "linkedin",
+    "status": "draft",
+    "target_date": "2026-02-25",
+    "publish_date": null,
+    "hook": "Every business I've looked at has at least $50K in hidden savings. Here's how I find them.",
+    "cta": "Try this on your own business. Map your top 3 workflows and ask: what's manual that shouldn't be?",
+    "draft_file": "drafts/week-02/05-ai-audit-framework.md",
+    "instagram_format": "carousel",
+    "metrics": {
+      "impressions": null,
+      "engagement": null,
+      "leads": null
+    }
+  },
+  {
+    "id": "W2-02",
+    "title": "What AI implementation actually looks like for a 20-person company",
+    "week": 2,
+    "type": "Case Study",
+    "platform": "linkedin",
+    "status": "draft",
+    "target_date": "2026-02-26",
+    "publish_date": null,
+    "hook": "Let me walk you through what AI implementation actually looks like for a 20-person service company.",
+    "cta": "These numbers are conservative. What would 15 extra hours per week mean for your team?",
+    "draft_file": "drafts/week-02/06-case-study-projection.md",
+    "instagram_format": "carousel",
+    "metrics": {
+      "impressions": null,
+      "engagement": null,
+      "leads": null
+    }
+  },
+  {
+    "id": "W2-03",
+    "title": "Stop hiring — automate first",
+    "week": 2,
+    "type": "Hot Take",
+    "platform": "linkedin",
+    "status": "draft",
+    "target_date": "2026-02-27",
+    "publish_date": null,
+    "hook": "Your next hire should be AI.",
+    "cta": "What's the last role you hired for that could have been partially automated?",
+    "draft_file": "drafts/week-02/07-stop-hiring-automate-first.md",
+    "instagram_format": "reel",
+    "metrics": {
+      "impressions": null,
+      "engagement": null,
+      "leads": null
+    }
+  },
+  {
+    "id": "W2-04",
+    "title": "How I use AI in my own work every day",
+    "week": 2,
+    "type": "Behind the Scenes",
+    "platform": "linkedin",
+    "status": "draft",
+    "target_date": "2026-02-28",
+    "publish_date": null,
+    "hook": "Here's exactly how I use AI in my own work every single day.",
+    "cta": "What AI tools have you tried? What worked and what didn't?",
+    "draft_file": "drafts/week-02/08-behind-the-scenes.md",
+    "instagram_format": "reel",
+    "metrics": {
+      "impressions": null,
+      "engagement": null,
+      "leads": null
+    }
+  },
+  {
+    "id": "W1-IG1",
+    "title": "AI Audit Explained — What We Actually Look At",
+    "week": 1,
+    "type": "Carousel",
+    "platform": "instagram",
+    "status": "draft",
+    "target_date": "2026-02-20",
+    "publish_date": null,
+    "hook": "What an AI audit actually looks like (no BS version)",
+    "cta": "Save this for when you're ready to audit your own business",
+    "draft_file": "drafts/instagram/carousel-ai-audit-explained.md",
+    "instagram_format": "carousel",
+    "metrics": {
+      "impressions": null,
+      "engagement": null,
+      "leads": null
+    }
+  },
+  {
+    "id": "W1-IG2",
+    "title": "What I Built This Week — AI Content Workflow",
+    "week": 1,
+    "type": "Reel",
+    "platform": "instagram",
+    "status": "draft",
+    "target_date": "2026-02-22",
+    "publish_date": null,
+    "hook": "I built an entire content management system with AI in one session",
+    "cta": "Follow @from0toai to see what I build next",
+    "draft_file": "drafts/instagram/reel-what-i-built-this-week.md",
+    "instagram_format": "reel",
+    "metrics": {
+      "impressions": null,
+      "engagement": null,
+      "leads": null
+    }
+  }
+]
